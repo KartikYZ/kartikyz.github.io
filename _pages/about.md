@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I'm a software engineer at Citadel. I'm interested in ML research and distributed systems. In my spare time, I like to build things using code, read topics in ML research, and learn about topics in math.
+Hi! I'm a software engineer at Modal Labs in New York. I was previously at Citadel. I'm interested in ML research and distributed systems. In my spare time, I like to build things using code, read topics in ML research, and learn about topics in math.
 
 I graduated recently with an MS CS at <b><strong>Georgia Tech</strong></b>. My degree specializations are Machine Learning and Systems. I graduated with a BS CS in December, 2023 from Georgia Tech as well. 
 
